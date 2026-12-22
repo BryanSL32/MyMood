@@ -1,24 +1,80 @@
-## MyMood 🎭
-MyMood adalah aplikasi pencatat emosi harian (daily mood tracker) sederhana berbasis React Native. Aplikasi ini dirancang untuk membantu pengguna melacak suasana hati setiap hari, menuliskan catatan singkat, serta melihat statistik dan riwayat perubahan emosi secara interaktif.
+# MyMood 🎭
+Aplikasi pencatat suasana hati (*mood tracker*) harian yang dibangun menggunakan **React Native** dan **Expo**. Aplikasi ini memungkinkan pengguna memilih emosi harian, menulis catatan singkat, melihat statistik persentase mood, memantau riwayat jurnal, serta mendukung mode gelap/terang (*Dark/Light Mode*).
 
-## 👤 Identitas Pembuat
-- **Nama:** BRYAN STEVENSON LEONARDO
+## Identitas Pembuat
+- Nama : Bryan Stevenson Leonardo
+- Nim : 253303620006
+- Program Studi : Sistem Informasi
+
+## Fitur Utama
+- **Pemilihan Mood Interaktif:** Menampilkan 5 pilihan suasana hati (`Happy`, `Neutral`, `Sad`, `Angry`, `Tired`) dengan emoji, warna unik, dan animasi skala (`transform: [{ scale: 1.08 }]`) saat dipilih.
+- **Pesan Khusus (*Conditional Rendering*):** Menampilkan kutipan penyemangat secara otomatis berdasarkan mood yang sedang dipilih.
+- **Catatan Singkat dengan Penghitung Karakter:** Input catatan (`TextInput`) dengan batas maksimal **100 karakter** lengkap dengan indikator sisa karakter secara *real-time*.
+- **Counter Total Jurnal:** Kartu ringkasan yang menampilkan jumlah total entri jurnal mood yang telah disimpan (`entryCount`).
+- **Dark Mode Toggle:** Tombol pengubah tema (☀️ / 🌙) yang mengganti skema warna aplikasi secara dinamis antara *Light Mode* dan *Dark Mode*.
+- **Statistik Mood:** Menampilkan *progress bar* persentase untuk setiap kategori mood (hanya tampil jika sudah ada data yang tersimpan).
+- **Riwayat Mood (`FlatList`):** Menampilkan daftar catatan mood yang telah disimpan lengkap dengan emoji, label, catatan, serta tanggal dan waktu penyimpanan.
+- **Reset Data:** Tombol **"Reset Semua Data"** yang hanya muncul jika terdapat entri (`entryCount > 0`) untuk mengembalikan semua state ke kondisi awal.
+
+## Tampilan / Identitas
+
+- **Nama:** Bryan Stevenson Leonardo
 - **NIM:** 253303620006
-- **Program Studi:** Sistem Informasi
+- **Program Studi:** Sistem Information
+- **Email:** bryanstevensonleonardo@unprimdn.ac.id
 
-## ✨ Fitur Utama
-- **Pemilihan Mood Interaktif:** Tersedia 5 pilihan suasana hati (Happy 😊, Neutral 😐, Sad 😢, Angry 😠, Tired 😴) lengkap dengan indikator warna khusus.
-- **Pesan Motivasi Dinamis:** Menampilkan kutipan atau pesan penyemangat secara otomatis sesuai dengan mood yang dipilih (Conditional Rendering).
-- **Catatan Harian Singkat:** Kolom input catatan dengan batas maksimal 100 karakter serta penghitung sisa karakter secara real-time.
-- **Penghitung Jurnal (Entry Counter):** Menampilkan total hari/catatan emosi yang telah berhasil disimpan.
-- **Statistik Mood:** Visualisasi persentase untuk setiap kategori mood menggunakan progress bar dinamis.
-- **Riwayat Mood (History List):** Daftar riwayat catatan sebelumnya yang dilengkapi dengan tanggal dan waktu pembuatan.
-- **Mode Gelap & Terang (Dark/Light Mode):** Tombol pengubah tema tampilan untuk kenyamanan mata pengguna.
-- **Reset Data:** Opsi untuk menghapus seluruh riwayat dan mengembalikan penghitung ke awal.
+## Teknologi yang Digunakan
 
-## 🛠️ Teknologi & Konsep yang Digunakan
-- **React Native (Core Components):** View, Text, TextInput, TouchableOpacity, FlatList, ScrollView, SafeAreaView, StatusBar
-- **React Hooks (useState):** Pengelolaan berbagai tipe state (Object, String, Number, Array, dan Boolean).
-- **Event Handling:** Pemisahan fungsi handler (handleSubmitMood, handleResetAll, handleToggleTheme) agar kode bersih dan mudah dikelola.
-- **Conditional Rendering:** Menggunakan operator logika && dan ternary untuk menampilkan pesan, tombol reset, statistik, dan riwayat hanya saat kondisi terpenuhi.
-- **StyleSheet API:** Penataan gaya (styling) yang terpisah dan mendukung tema dinamis.
+- [React Native](https://reactnative.dev/)
+- [Expo](https://expo.dev/)
+- JavaScript
+
+## Struktur Folder
+
+```text
+MyMood/
+├── .expo/
+├── assets/
+├── node_modules/
+├── .gitignore
+├── AGENTS.md
+├── App.js
+├── app.json
+├── index.js
+├── LICENSE
+├── package-lock.json
+└── package.json
+```
+
+## Cara Menjalankan Proyek
+
+1. **Clone repositori ini**
+   ```bash
+   git clone [https://github.com/BryanSL32/MyMood.git]
+   ```
+
+2. **Masuk ke direktori proyek**
+   ```bash
+   cd MyMood
+   ```
+
+3. **Instal dependensi**
+   ```bash
+   npm install
+   ```
+
+4. **Jalankan server Expo**
+   ```bash
+   npx expo start
+   ```
+
+5. **Buka aplikasi**
+   - Pindai kode QR menggunakan aplikasi **Expo Go** di perangkat Android atau iOS.
+   - Atau tekan `a` untuk membuka di emulator Android, `i` untuk simulator iOS, dan `w` untuk menjalankan di browser web.
+
+## Screenshot dari Handphone
+<img width="280" alt="tp10 4 (1)" src="https://github.com/user-attachments/assets/cb595948-6255-480a-a379-ba02a9c80b71" />
+<img width="280" alt="tp10 3 (1)" src="https://github.com/user-attachments/assets/2100cdd3-ad3c-446c-b22e-a6d99fdb0a12" />
+<img width="280" alt="tp10 2 (1)" src="https://github.com/user-attachments/assets/992a6a2b-57f4-4fde-b3f4-3d4ffd887f3b" />
+<img width="280" alt="tp10 1 (1)" src="https://github.com/user-attachments/assets/830eb7ea-1b1a-4233-9c60-4cc089ddbbed" />
+<img width="280" alt="tp10 (1)" src="https://github.com/user-attachments/assets/9e9873f5-b457-41d6-8fff-f047368c4e5e" />
