@@ -72,6 +72,17 @@ MyMood/
    - Pindai kode QR menggunakan aplikasi **Expo Go** di perangkat Android atau iOS.
    - Atau tekan `a` untuk membuka di emulator Android, `i` untuk simulator iOS, dan `w` untuk menjalankan di browser web.
 
+## Refleksi
+
+Selama mengerjakan proyek MyMood ini, saya belajar banyak mengenai penerapan `useState` dengan berbagai tipe data (objek, string, angka, array, dan boolean) serta bagaimana cara melakukan *conditional rendering* agar tampilan aplikasi menjadi lebih dinamis. Tantangan utama yang saya hadapi adalah mengatur perubahan tema gelap/terang (*Dark/Light Mode*) agar seluruh komponen termasuk `TextInput`, kartu riwayat, dan tombol ikut berubah warna secara konsisten, serta menyesuaikan *layout* `FlatList` di dalam `ScrollView` agar tidak terjadi error *scrolling*.
+
+Dari kendala tersebut, saya memahami pentingnya memisahkan *event handler* seperti `handleSubmitMood`, `handleResetAll`, dan `handleToggleTheme` agar logika kode lebih terstruktur dan mudah dibaca dibandingkan menggunakan fungsi *inline*. Selain itu, pengalaman ini juga membuat saya lebih teliti dalam mengelola alur penyimpanan data sementara di *state* serta menata file `README.md` yang informatif di repositori GitHub.
+
+## Pertanyaan untuk Dosen
+
+1. Pada aplikasi **MyMood** saat ini, riwayat jurnal masih tersimpan di dalam *state* sehingga datanya hilang saat aplikasi ditutup. Apakah di pertemuan selanjutnya kita akan mempelajari cara menyimpan data secara permanen di perangkat (misalnya dengan `AsyncStorage`), atau ada pendekatan lain yang disarankan?
+2. Di dalam proyek ini saya menempatkan `FlatList` di dalam `ScrollView` dengan menambahkan `scrollEnabled={false}`. Untuk aplikasi produksi dengan data riwayat yang sangat banyak, apakah sebaiknya seluruh halaman dijadikan satu `FlatList` dengan `ListHeaderComponent` agar performanya lebih optimal?
+
 ## Screenshot dari Handphone
 <img width="280" alt="tp10 4 (1)" src="https://github.com/user-attachments/assets/cb595948-6255-480a-a379-ba02a9c80b71" />
 <img width="280" alt="tp10 3 (1)" src="https://github.com/user-attachments/assets/2100cdd3-ad3c-446c-b22e-a6d99fdb0a12" />
